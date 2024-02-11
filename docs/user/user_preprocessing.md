@@ -100,7 +100,7 @@ MATERIALS TYPE <material_type_2>
 - `DAMPING` is the mass proportional damping. This factor introduces damping forces caused by the absolute velocities of the model. This parameter is optional.
 - `<prop_n>` Defines the value of the property with name `prop_n`. The labels depends of each material. 
 
-To see the available list of materials see [Material](/theory/materials/materials_overview) 
+To see the available list of materials see [Material](../theory/materials/materials_overview) 
 
 _Example_: 
 
@@ -146,7 +146,7 @@ Decrease VALUES = 0, 1 ,7 ,0
 ```
 Defines the amplitude: 
 
-<canvas id="Amplitude" width="700" height="400">Désolé, votre navigateur ne prend pas en charge &lt;canvas&gt;.</canvas>
+<canvas id="Amplitude" width="700" height="400">Sorry, your browser does not support &lt;canvas&gt;.</canvas>
 
 ### Constraints 
 
@@ -194,7 +194,7 @@ Increase VALUES = 0, 0 ,7 , 2.5
 ```
 The displacement rate evolution is given by: 
 
-<canvas id="BCAmplitude" width="700" height="400">Désolé, votre navigateur ne prend pas en charge &lt;canvas&gt;.</canvas>
+<canvas id="BCAmplitude" width="700" height="400">Sorry, your browser does not support &lt;canvas&gt;.</canvas>
 
 !!! tip
     The order of blocks doesn't have any importance, you can make reference to an amplitude even if the amplitude block is defined after.
@@ -231,7 +231,7 @@ normal_pressure  P =  1.0 AMPLITUDE = vacuum
 AMPLITUDES TYPE TABULAR
 vacuum VALUES = 0., 0. , 5., -1.0 
 ```
-<canvas id="LoadAmplitude" width="700" height="400">Désolé, votre navigateur ne prend pas en charge &lt;canvas&gt;.</canvas>
+<canvas id="LoadAmplitude" width="700" height="400">Sorry, your browser does not support&lt;canvas&gt;.</canvas>
 
 ### Nodes
 
@@ -271,7 +271,7 @@ P_FORCE   FZ = 1.0
 
 This defines 3 points :
 
-<canvas id="NodeTri" width="700" height="400">Désolé, votre navigateur ne prend pas en charge &lt;canvas&gt;.</canvas>
+<canvas id="NodeTri" width="700" height="400">Sorry, your browser does not support&lt;canvas&gt;.</canvas>
 
 
 ### Elements
@@ -309,7 +309,7 @@ ELEMENTS TYPE MEMBRANE_3
 
 This defines a triangular membrane element from node 1, 2 and 3, using the constitutive behavior defined for the elastic material.
 
-<canvas id="ElementTri" width="700" height="400">Désolé, votre navigateur ne prend pas en charge &lt;canvas&gt;.</canvas>
+<canvas id="ElementTri" width="700" height="400">Sorry, your browser does not support&lt;canvas&gt;.</canvas>
 
 ### Contact 
 

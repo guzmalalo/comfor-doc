@@ -1,3 +1,5 @@
+# Welcome
+
 ![Placeholder](assets/img/forming.png){ align=right }
 
 Comfor is an Explicit FEM code written in C++. The aim of this software is to

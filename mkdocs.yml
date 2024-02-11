@@ -1,4 +1,4 @@
-site_name: Comfor Documentation 
+site_name: Comfor Documentation
 site_author: Eduardo Guzman
 site_dir: public
 site_url: https://comfor.gitlab.io/comfor-doc
@@ -8,65 +8,73 @@ copyright: Copyright &copy; 2021 - 2024 Eduardo Guzman
 docs_dir: docs
 
 nav:
-  - 'Home':
-    - 'Welcome': index.md
-    - 'Quick Start': overview/quick_starter_guide.md
-    - 'Downloads': overview/download_page.md
-  - 'User':
-    - 'Overview': user/user_overview.md
-    - 'Pre-processing': user/user_preprocessing.md
-    - 'Analysis': user/user_analysis.md
-    - 'Post-processing': user/user_postprocessing.md
-  - 'Theory':
-    - 'Overview': theory/theory_overview.md
-    - 'Continuum Mechanics': theory/continuum_mechanics.md
-    - 'Composite Materials': theory/materials/composite_materials.md
-    - 'Materials overview': theory/materials/materials_overview.md
-    - 'Solvers': theory/solvers/solvers_overview.md
-  - 'Developer':
-    - 'Overview': developer/dev_overview.md
-    - 'Using git': developer/dev_git.md
-    - 'Modularity': developer/dev_mod.md
-
-
+  - Home:
+      - Welcome: index.md
+      - Quick Start: overview/quick_starter_guide.md
+      - Downloads: overview/download_page.md
+  - User:
+      - "Overview": user/user_overview.md
+      - "Pre-processing": user/user_preprocessing.md
+      - "Analysis": user/user_analysis.md
+      - "Post-processing": user/user_postprocessing.md
+  - Theory:
+      - "Overview": theory/theory_overview.md
+      - "Continuum Mechanics": theory/continuum_mechanics.md
+      - "Composite Materials": theory/materials/composite_materials.md
+      - "Materials overview": theory/materials/materials_overview.md
+      - "Solvers": theory/solvers/solvers_overview.md
+  - Developer:
+      - "Overview": developer/dev_overview.md
+      - "Using git": developer/dev_git.md
+      - "Modularity": developer/dev_mod.md
+  - Blog:
+      - blog/index.md
 theme:
   name: material
-  analytics: 
-    gtag: 'G-7CEE34RD0F'
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - search.suggest
+  analytics:
+    gtag: "G-7CEE34RD0F"
   # Select here your language: en, fr, ...
   language: en
-  features:
-    - search.suggest
 
 markdown_extensions:
-    - toc:
-        permalink: "#"
-        baselevel: 2
-        separator: "_"
-    - attr_list
-    - footnotes 
-    - fenced_code 
-    - def_list 
-    - admonition #"attention", "caution", "danger", "error", "hint", "important", "note", "tip", "warning", "admonition"
-    - pymdownx.arithmatex:        # LaTeX syntax
-        generic: true
-    - pymdownx.emoji:             # :smile: :heart: :thumbsup:
-        emoji_index: !!python/name:materialx.emoji.twemoji
-        emoji_generator: !!python/name:materialx.emoji.to_svg
-    - pymdownx.tasklist          # - [X] item
-    - pymdownx.tabbed             # === "Tab 1"
-    #- pymdownx.superfences
+  - toc:
+      permalink: true
+  - attr_list
+  - footnotes
+  - fenced_code
+  - def_list
+  - admonition #"attention", "caution", "danger", "error", "hint", "important", "note", "tip", "warning", "admonition"
+  - pymdownx.highlight:
+      use_pygments: true
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.arithmatex: # LaTeX syntax
+      generic: true
+  - pymdownx.emoji:
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+  - pymdownx.tasklist # - [X] item
+  - pymdownx.tabbed # === "Tab 1"
+  - pymdownx.superfences
 
 plugins:
   - search
   - bibtex:
       bib_file: "docs/Bibliography.bib"
       csl_file: "docs/assets/csl/nature.csl"
+  - blog
   #    - mermaid2
 
 extra_javascript:
   - https://polyfill.io/v3/polyfill.min.js?features=es6
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js   # Math ajax
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js # Math ajax
   - https://cdn.jsdelivr.net/npm/chart.js@3.2.0/dist/chart.min.js # chart.js
   - assets/js/xy_graphs.js
   - assets/js/table_rtd.js
@@ -78,7 +86,7 @@ extra_css:
 extra:
   consent:
     title: Cookie consent
-    description: >- 
+    description: >-
       We use cookies to recognize your repeated visits and preferences, as well
       as to measure the effectiveness of our documentation and whether users
       find what they're searching for. With your consent, you're helping us to

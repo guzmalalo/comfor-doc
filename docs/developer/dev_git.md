@@ -4,19 +4,19 @@ To start using Git from your computer, you must enter your credentials (user nam
 
 In your shell, add your user name:
 
-```
+```sh
 git config --global user.name "your_username"
 ```
 
 And your email address:
 
-```
+```sh
 git config --global user.email "your_email_address@example.com"
 ```
 
 To check the configuration, run:
 
-```
+```sh
 git config --global --list
 ```
 
@@ -33,7 +33,7 @@ If you do not have an existing SSH key pair, generate a new one.
     
     For example, for ED25519:
     
-    ```
+    ```sh
     ssh-keygen -t ed25519 -C "<comment>"
     ```
     
@@ -65,19 +65,19 @@ To use SSH with GitLab, copy your public key to your GitLab account.
     
     **macOS:**
     
-    ```
+    ```sh
     tr -d '\n' < ~/.ssh/id_ed25519.pub | pbcopy
     ```
 
    **Linux** (requires the `xclip` package):
 
-```
+```sh
 xclip -sel clip < ~/.ssh/id_ed25519.pub
 ```
 
    **Git Bash on Windows:**
 
-```
+```sh
 cat ~/.ssh/id_ed25519.pub | clip
 ```
 

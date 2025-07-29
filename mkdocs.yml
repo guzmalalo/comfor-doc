@@ -8,36 +8,36 @@ copyright: Copyright &copy; 2021 - 2024 Eduardo Guzman
 docs_dir: docs
 
 nav:
-  - 'Home':
-    - 'Welcome': index.md
-#    - 'Quick Start': overview/quick_starter_guide.md
-#    - 'Downloads': overview/download_page.md
-  - 'Getting started':
-     - 'Quick Start': overview/quick_starter_guide.md
-     - 'Downloads': overview/download_page.md
-     - 'Tutorial': index.md
-#    - 'Overview': user/user_overview.md
-#    - 'Pre-processing': user/user_preprocessing.md
-#    - 'Analysis': user/user_analysis.md
-#    - 'Post-processing': user/user_postprocessing.md
-  - 'Docs':
-    - 'Overview': theory/theory_overview.md
-    - 'Continuum Mechanics': theory/continuum_mechanics.md
-    - 'Composite Materials': theory/materials/composite_materials.md
-    - 'Materials overview': theory/materials/materials_overview.md
-    - 'Solvers': theory/solvers/solvers_overview.md
-  - 'API':
-    - 'Overview': developer/dev_overview.md
-    - 'Using git': developer/dev_git.md
-    - 'Modularity': developer/dev_mod.md
-  - 'Road map':
-    - 'Test': index.md
-  - 'Contributing':
-    - 'Test': index.md
-  - 'FAQ':
-    - 'Test': index.md
-  - 'Partners':
-    - 'Test': index.md
+  - Home: index.md
+
+  - Getting started:
+    - Quickstart: en/getting-started/quickstart.md
+    - Download: en/getting-started/download.md
+    - Tutorial: en/getting-started/tutorial.md
+
+  - Docs:
+    - Overview: en/docs/index-docs.md
+    - Preprocessing: en/docs/preprocessing.md
+    - Simulation: en/docs/simulation.md
+    - Post-processing: en/docs/postprocessing.md
+    - Theory: en/docs/theory.md
+
+  - DEV:
+    - Overview0: en/dev/index-dev.md
+    - Git: en/dev/git.md
+    - API: en/dev/API.md
+    - License: en/dev/license.md
+    - Code of conduct: en/dev/code-of-conduct.md
+
+  - Work with us:
+    - Welcome: en/work-with-us/work-with-us.md
+    - Entreprise: en/work-with-us/entreprise.md
+    - Academic: en/work-with-us/academic.md
+
+  - News:
+    - News: en/news/index-news.md
+
+
 
 theme:
 
@@ -86,7 +86,9 @@ theme:
   features:
       - navigation.footer
       - navigation.tabs
-
+      - navigation.sections
+      - navigation.instant
+      
 
 
 markdown_extensions:
@@ -113,7 +115,7 @@ plugins:
   - bibtex:
       bib_file: "docs/Bibliography.bib"
       csl_file: "docs/assets/csl/nature.csl"
-  #    - mermaid2
+  
 
 extra_javascript:
   - https://polyfill.io/v3/polyfill.min.js?features=es6

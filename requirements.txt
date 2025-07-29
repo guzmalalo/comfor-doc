@@ -7,3 +7,7 @@ mkdocs-bibtex
 # Add your custom theme if not inside a theme_dir
 # (https://github.com/mkdocs/mkdocs/wiki/MkDocs-Themes)
 mkdocs-material
+
+#Language selection plugin
+mkdocs-static-i18n
+
